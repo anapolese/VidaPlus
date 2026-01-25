@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/VidaPlus/static/css/main.ab984484.css",
+    "main.js": "/VidaPlus/static/js/main.fd483bdb.js",
+    "static/js/453.255b8eb9.chunk.js": "/VidaPlus/static/js/453.255b8eb9.chunk.js",
+    "index.html": "/VidaPlus/index.html",
+    "main.ab984484.css.map": "/VidaPlus/static/css/main.ab984484.css.map",
+    "main.fd483bdb.js.map": "/VidaPlus/static/js/main.fd483bdb.js.map",
+    "453.255b8eb9.chunk.js.map": "/VidaPlus/static/js/453.255b8eb9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab984484.css",
+    "static/js/main.fd483bdb.js"
+  ]
+}
