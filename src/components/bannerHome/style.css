@@ -1,0 +1,54 @@
+.banner {
+    width: 100%;
+    height: 40vh;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.banner-content {
+    text-align: left;
+    color: white;
+    padding: 2rem;
+    max-width: 800px;
+}
+
+.banner-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1px;
+    text-shadow: 2px 2px 4px rgba(60, 60, 60, 0.5);
+}
+
+.banner-subtitle {
+    font-size: 1.5rem;
+    margin: 5px;
+    font-weight: 300;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+    .banner-title {
+        font-size: 2rem;
+    }
+    
+    .banner-subtitle {
+        font-size: 1.2rem;
+    }
+}
