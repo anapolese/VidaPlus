@@ -10,7 +10,7 @@ Após 'Login Funcionário' para outros funcionários, iria para a respectiva hom
 
 Para saber mais sobre como seria algumas outras páginas que não foram implementadas: https://miro.com/app/board/uXjVGVeKSe4=/?share_link_id=202253754602
 
-Eventualmente pretendo refinar algumas páginas, componentes e responsividade.
+Eventualmente pretendo refinar algumas páginas, componentes, loaders, responsividade, etc.
 
 Esta página foi criada para fins acadêmicos.
 
