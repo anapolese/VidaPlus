@@ -1,18 +1,25 @@
 {
   "files": {
-    "main.css": "/VidaPlus/static/css/main.e68cbf85.css",
-    "main.js": "/VidaPlus/static/js/main.1b408015.js",
+    "main.css": "/VidaPlus/static/css/main.dc4e4072.css",
+    "main.js": "/VidaPlus/static/js/main.550b645d.js",
     "static/js/453.255b8eb9.chunk.js": "/VidaPlus/static/js/453.255b8eb9.chunk.js",
+    "static/media/medium-shot-sick-woman-home.jpg": "/VidaPlus/static/media/medium-shot-sick-woman-home.7b6e868264b41f534c76.jpg",
     "static/media/seatle-grace.jpg": "/VidaPlus/static/media/seatle-grace.c4884d6e6cdff6f5ca88.jpg",
+    "static/media/teamReadyWork.jpg": "/VidaPlus/static/media/teamReadyWork.40795df731ab97971904.jpg",
     "static/media/twoDoctors.jpg": "/VidaPlus/static/media/twoDoctors.242e901c4417d7d68c32.jpg",
+    "static/media/close-up-medical-team-ready-work.jpg": "/VidaPlus/static/media/close-up-medical-team-ready-work.8af66405fc17e46975b4.jpg",
     "static/media/doctorNpatient.jpg": "/VidaPlus/static/media/doctorNpatient.2e60f8989cbc8d4ea74f.jpg",
+    "static/media/sickPerson.jpg": "/VidaPlus/static/media/sickPerson.d4d2a4b925918acbf8d8.jpg",
+    "static/media/house.png": "/VidaPlus/static/media/house.d50bbbacb4df3d9c490a.png",
+    "static/media/grey.png": "/VidaPlus/static/media/grey.237fc1af023875d4b00c.png",
+    "static/media/princeton.jpg": "/VidaPlus/static/media/princeton.efaa95d8ff71b19d0b0d.jpg",
     "index.html": "/VidaPlus/index.html",
-    "main.e68cbf85.css.map": "/VidaPlus/static/css/main.e68cbf85.css.map",
-    "main.1b408015.js.map": "/VidaPlus/static/js/main.1b408015.js.map",
+    "main.dc4e4072.css.map": "/VidaPlus/static/css/main.dc4e4072.css.map",
+    "main.550b645d.js.map": "/VidaPlus/static/js/main.550b645d.js.map",
     "453.255b8eb9.chunk.js.map": "/VidaPlus/static/js/453.255b8eb9.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e68cbf85.css",
-    "static/js/main.1b408015.js"
+    "static/css/main.dc4e4072.css",
+    "static/js/main.550b645d.js"
   ]
 }

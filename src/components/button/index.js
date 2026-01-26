@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import './style.css'
 
-export function Button({ textBody, route = '/' }) {
+export function Button({ textBody, type = 'button', route = '/' }) {
   const navigate = useNavigate()
 
   const handleClick = () => {
@@ -10,7 +10,7 @@ export function Button({ textBody, route = '/' }) {
   }
 
   return (
-    <button className="button" onClick={handleClick}>
+    <button className="button" onClick={handleClick} type={type}>
       {textBody}
     </button>
   )
