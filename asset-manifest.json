@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/VidaPlus/static/css/main.dc4e4072.css",
-    "main.js": "/VidaPlus/static/js/main.0c586307.js",
+    "main.js": "/VidaPlus/static/js/main.550b645d.js",
     "static/js/453.255b8eb9.chunk.js": "/VidaPlus/static/js/453.255b8eb9.chunk.js",
     "static/media/medium-shot-sick-woman-home.jpg": "/VidaPlus/static/media/medium-shot-sick-woman-home.7b6e868264b41f534c76.jpg",
     "static/media/seatle-grace.jpg": "/VidaPlus/static/media/seatle-grace.c4884d6e6cdff6f5ca88.jpg",
@@ -15,11 +15,11 @@
     "static/media/princeton.jpg": "/VidaPlus/static/media/princeton.efaa95d8ff71b19d0b0d.jpg",
     "index.html": "/VidaPlus/index.html",
     "main.dc4e4072.css.map": "/VidaPlus/static/css/main.dc4e4072.css.map",
-    "main.0c586307.js.map": "/VidaPlus/static/js/main.0c586307.js.map",
+    "main.550b645d.js.map": "/VidaPlus/static/js/main.550b645d.js.map",
     "453.255b8eb9.chunk.js.map": "/VidaPlus/static/js/453.255b8eb9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dc4e4072.css",
-    "static/js/main.0c586307.js"
+    "static/js/main.550b645d.js"
   ]
 }
