@@ -1,12 +1,10 @@
 .footer {
   width: 100%;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #000;
+  color: #374151;
 }
 
-/* Top section */
 .footer-top {
-  background-color: #eaeaea;
+  background-color: #e6e4dc;
   padding: 40px 60px;
   display: flex;
   gap: 40px;
@@ -40,9 +38,8 @@
   max-width: 260px;
 }
 
-/* Bottom section */
 .footer-bottom {
-  background-color: #bfbfbf;
+  background-color: #f6f5f0;
   padding: 15px 60px;
   display: flex;
   align-items: center;
@@ -50,17 +47,28 @@
 }
 
 .footer-logo {
+  color: #40654e;
+  text-decoration: none;
+  font-size: 1.2rem;
   font-weight: bold;
-  font-size: 16px;
+}
+
+.footer-nav .menu-list {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 18px 0;
+  padding: 0;
 }
 
 .footer-nav a {
-  margin-left: 20px;
+  color: #374151;
   text-decoration: none;
-  color: #000;
-  font-size: 14px;
+  list-style: none;
+  font-weight: 500;
+  transition: color 0.3s;
 }
 
 .footer-nav a:hover {
-  text-decoration: underline;
+  color: #2a4635;
 }

@@ -1,20 +1,20 @@
 .button {
-    background-color: #6b9f7f;
-    color: white;
-    padding: 0.65rem 1rem;
-    margin: 4px;
-    border: 1px solid #5a8a6d;
-    max-width: 150px;
-    border-radius: 8px;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: background-color 0.3s;
+  background-color: #6b9f7f;
+  color: white;
+  padding: 0.65rem 1rem;
+  margin: 2px;
+  border: 1px solid #5a8a6d;
+  max-width: 150px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
 }
 
 .button:hover {
-    background-color: #5a8a6d;
+  background-color: #5a8a6d;
 }
 
 .button:active {
-    background-color: #4d7a5e;
+  background-color: #4d7a5e;
 }

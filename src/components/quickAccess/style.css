@@ -1,0 +1,22 @@
+.cards-section {
+  padding: 0 1rem 3.5rem 1rem;
+  margin: 15px 0;
+  background-color: #f9fafb;
+  display: flex;
+  justify-content: center;
+}
+
+.cards-container {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 200px));
+  justify-content: center;
+  justify-items: center;
+}
+
+.cards-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
