@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/VidaPlus/static/css/main.e68cbf85.css",
+    "main.js": "/VidaPlus/static/js/main.1b408015.js",
+    "static/js/453.255b8eb9.chunk.js": "/VidaPlus/static/js/453.255b8eb9.chunk.js",
+    "static/media/seatle-grace.jpg": "/VidaPlus/static/media/seatle-grace.c4884d6e6cdff6f5ca88.jpg",
+    "static/media/twoDoctors.jpg": "/VidaPlus/static/media/twoDoctors.242e901c4417d7d68c32.jpg",
+    "static/media/doctorNpatient.jpg": "/VidaPlus/static/media/doctorNpatient.2e60f8989cbc8d4ea74f.jpg",
+    "index.html": "/VidaPlus/index.html",
+    "main.e68cbf85.css.map": "/VidaPlus/static/css/main.e68cbf85.css.map",
+    "main.1b408015.js.map": "/VidaPlus/static/js/main.1b408015.js.map",
+    "453.255b8eb9.chunk.js.map": "/VidaPlus/static/js/453.255b8eb9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e68cbf85.css",
+    "static/js/main.1b408015.js"
+  ]
+}

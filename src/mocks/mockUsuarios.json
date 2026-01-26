@@ -1,37 +1,37 @@
 [
-    {
-        "CPF": "00100500998",
-        "nome": "Enzo Alves",
-        "email": "enzo@email.com",
-        "senha": "senha123",
-        "tipo": "paciente"
-    },
-    {
-        "ID": "ADM001",
-        "CPF": "02110500998",
-        "nome": "Meredite Cinza",
-        "email": "meredite@email.com",
-        "senha": "senha123",
-        "tipo": "administrador"
-    },
-    {
-        "ID": "EMP001",
-        "CPF": "10110500998",
-        "nome": "Derek Pastor",
-        "email": "derek@email.com",
-        "senha": "senha123",
-        "tipo": "funcionario",
-        "cargo": "Médico",
-        "especialidade": "Neurocirurgia"
-    },
-    {
-        "ID": "EMP002",
-        "CPF": "10210500998",
-        "nome": "Catarina Raposa",
-        "email": "catarina@email.com",
-        "senha": "senha123",
-        "tipo": "funcionario",
-        "cargo": "Médico",
-        "especialidade": "Urologia"
-    }
+  {
+    "CPF": "00100500998",
+    "nome": "Enzo Alves",
+    "email": "enzo@email.com",
+    "senha": "senha123",
+    "tipo": "paciente"
+  },
+  {
+    "ID": "ADM001",
+    "CPF": "02110500998",
+    "nome": "Meredite Cinza",
+    "email": "meredite@email.com",
+    "senha": "senha123",
+    "tipo": "administrador"
+  },
+  {
+    "ID": "EMP001",
+    "CPF": "10110500998",
+    "nome": "Derek Pastor",
+    "email": "derek@email.com",
+    "senha": "senha123",
+    "tipo": "funcionario",
+    "cargo": "Médico",
+    "especialidade": "Neurocirurgia"
+  },
+  {
+    "ID": "EMP002",
+    "CPF": "10210500998",
+    "nome": "Catarina Raposa",
+    "email": "catarina@email.com",
+    "senha": "senha123",
+    "tipo": "funcionario",
+    "cargo": "Médico",
+    "especialidade": "Urologia"
+  }
 ]

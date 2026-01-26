@@ -1,6 +1,6 @@
 {
   "name": "vidaplus",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "homepage": "https://anapolese.github.io/VidaPlus/",
   "private": true,
   "dependencies": {
@@ -40,5 +40,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "prettier": "^3.8.1"
   }
 }
