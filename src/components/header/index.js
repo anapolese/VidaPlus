@@ -3,8 +3,13 @@ import { Link } from 'react-router-dom'
 import { Button } from '../button'
 import './style.css'
 
-export function Header({ buttons = [] }) {
+export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+
+  const buttons = [
+    { textBody: 'Login', route: '/selecione-tipo?action=login' },
+    { textBody: 'Criar Conta', route: '/criar-conta-paciente' }
+  ]
 
   const menuItems = [
     { label: 'Início', path: '/' },

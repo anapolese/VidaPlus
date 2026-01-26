@@ -1,25 +1,24 @@
 import { Header } from '../../components/header'
+import { Footer } from '../../components/footer'
 import { AboutUs } from '../../components/aboutUs'
 import { Banner } from '../../components/bannerHome'
-import { Footer } from '../../components/footer'
 import { QuickAccess } from '../../components/quickAccess'
 import { OurHospitals } from '../../components/ourHospitals'
-import bannerImage from '../../assets/images/doctorNpatient.jpg'
+import Cinza from '../../assets/images/grey.png'
+import Casa from '../../assets/images/house.png'
+import Doente from '../../assets/images/sickPerson.jpg'
+import Princeton from '../../assets/images/princeton.jpg'
 import seattleGrace from '../../assets/images/seatle-grace.jpg'
+import bannerImage from '../../assets/images/doctorNpatient.jpg'
 import './style.css'
 
 export function Home() {
-  const headerButtons = [
-    { textBody: 'Login', route: '/login' },
-    { textBody: 'Criar Conta', route: '/criarConta' }
-  ]
-
   const hospitals = [
     {
-      title: 'Hospital Abílio Mendes',
+      title: 'Princeton-Plainsboro',
       description: 'Atendimento 24h',
-      icon: '🏥',
-      route: '/hospital-central'
+      image: Princeton,
+      route: 'https://house.fandom.com/wiki/Princeton-Plainsboro_Teaching_Hospital'
     },
     {
       title: 'Seattle Grace',
@@ -32,24 +31,24 @@ export function Home() {
   const cards = [
     {
       title: 'Portal do Paciente',
-      icon: '👤',
+      image: Doente,
       route: '/login-paciente'
     },
     {
       title: 'Portal do Médico',
-      icon: '🧑‍⚕️',
+      image:  Casa,
       route: '/login-funcionario'
     },
     {
       title: 'Portal do Administrador',
-      icon: '🧑‍💼',
+      image: Cinza,
       route: '/login-funcionario'
     }
   ]
 
   return (
     <div className="home-page">
-      <Header buttons={headerButtons} />
+      <Header />
       <main>
         <section>
           <Banner

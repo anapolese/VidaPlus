@@ -3,11 +3,11 @@ import { About } from './pages/about/index'
 import { Contato } from './pages/contact/index'
 import { Routes, Route } from 'react-router-dom' 
 import { ScrollToTop } from './components/scrollToTop'
-import { SelecionarTipo } from './pages/selectRole/index'
-import { LoginPaciente } from './pages/login/loginPaciente/index'
-import { LoginFuncionario } from './pages/login/loginFuncionario/index'
-import { CriarContaPaciente } from './pages/createAccount/createAccountPacient/index'
-import { CriarContaFuncionario } from './pages/createAccount/createAccountEmployee/index'
+import { SelecionarTipo } from './pages/selectRole'
+import { LoginPaciente } from './pages/login/loginPaciente'
+import { LoginFuncionario } from './pages/login/loginFuncionario'
+import { CriarContaPaciente } from './pages/createAccount/createAccountPatient'
+import { CriarContaFuncionario } from './pages/createAccount/createAccountEmployee'
 
 function App() {
   return (

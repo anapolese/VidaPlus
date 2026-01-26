@@ -6,14 +6,9 @@ import bannerImage from '../../assets/images/twoDoctors.jpg'
 import './style.css'
 
 export function About() {
-  const headerButtons = [
-    { textBody: 'Login', route: '/login' },
-    { textBody: 'Criar Conta', route: '/criarConta' }
-  ]
-
   return (
     <div className="about-page">
-      <Header buttons={headerButtons} />
+      <Header />
       <main>
         <section>
           <Banner
